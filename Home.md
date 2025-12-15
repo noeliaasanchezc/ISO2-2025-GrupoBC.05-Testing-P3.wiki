@@ -11,38 +11,45 @@ Pareja 3: Noelia Palomino y Roberto Martínez.
 
 A continuación se incluyen los enlaces directos a los elementos más relevantes del proceso de testing.  
 Todos los documentos y resultados se encuentran en la **rama `develop`** del repositorio.
-
 ### 📊 Informe de Cobertura (JaCoCo)
 
 - 📁 **Informe HTML de cobertura (principal)**  
-  👉 [target/site/jacoco/index.html](https://github.com/ISO2-2025-GrupoBC05/ISO2-2025-GrupoBC.05-Testing-P3/tree/develop/target/site/jacoco)  
-  Informe visual generado por JaCoCo donde se muestra la cobertura de líneas, ramas y métodos.
+  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/index.html  
+  Informe visual generado por JaCoCo donde se puede comprobar la cobertura de líneas, métodos y ramas del código.
 
 - 📄 **Informe XML de JaCoCo**  
-  👉 [jacoco.xml](https://github.com/ISO2-2025-GrupoBC05/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/target/site/jacoco/jacoco.xml)  
-  Archivo utilizado para análisis automático de cobertura.
+  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/jacoco.xml  
+  Archivo utilizado para análisis automático de la cobertura.
 
 - 📄 **Informe CSV de JaCoCo**  
-  👉 [jacoco.csv](https://github.com/ISO2-2025-GrupoBC05/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/target/site/jacoco/jacoco.csv)  
-  Resumen numérico de los datos de cobertura obtenidos.
+  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/jacoco.csv  
+  Resumen numérico de los resultados de cobertura obtenidos.
 
-### 🧪 Resultados de Ejecución de Pruebas
+### 🧪 Resultados de las Pruebas Unitarias
 
-- 📁 **Resultados de las pruebas unitarias (Maven Surefire)**  
-  👉 [target/surefire-reports](https://github.com/ISO2-2025-GrupoBC05/ISO2-2025-GrupoBC.05-Testing-P3/tree/develop/target/surefire-reports)  
-  Contiene los informes generados tras la ejecución de los tests unitarios.
+- 📁 **Informes de ejecución (Maven Surefire)**  
+  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/tree/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/surefire-reports  
+  Contiene los informes generados tras la ejecución de las pruebas unitarias, mostrando los tests ejecutados y su resultado.
 
-### 📂 Código de Pruebas Unitarias
+### 📂 Código Analizado y Probado
 
-- 📁 **Tests JUnit**  
-  👉 [src/test/java/com/grupoBC05/testing](https://github.com/ISO2-2025-GrupoBC05/ISO2-2025-GrupoBC.05-Testing-P3/tree/develop/src/test/java/com/grupoBC05/testing)  
-  Implementación de las pruebas unitarias asociadas a las clases del proyecto.
+- 📄 **Clase principal del sistema**  
+  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/src/main/java/RecomendadorActividades.java  
+  Clase principal sobre la que se han diseñado y aplicado las pruebas unitarias.
 
-### ⚙️ Configuración de Testing
+- 📄 **Clase de pruebas unitarias (JUnit)**  
+  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/src/test/java/com/grupoBC05/testing/RecomendadorActividadesTest.java  
+  Implementación de las pruebas unitarias que validan el comportamiento de la clase principal.
 
-- 📄 **Configuración Maven (pom.xml)**  
-  👉 [pom.xml](https://github.com/ISO2-2025-GrupoBC05/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/pom.xml)  
-  Incluye la configuración de los plugins:
+- 📁 **Directorio completo de tests**  
+  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/tree/develop/ISO2-2025-GrupoBC.05-Testing-P3/src/test/java/com/grupoBC05/testing  
+  Contiene todas las pruebas unitarias desarrolladas para el proyecto.
+
+### ⚙️ Configuración del Testing
+
+- 📄 **Archivo de configuración Maven (pom.xml)**  
+  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/pom.xml  
+  Incluye la configuración de las herramientas de testing utilizadas:
   - Maven Surefire Plugin
   - JaCoCo Maven Plugin
 
