@@ -13,42 +13,34 @@ A continuación se incluyen los enlaces directos a los elementos más relevantes
 Todos los documentos y resultados se encuentran en la **rama `develop`** del repositorio.
 ### 📊 Informe de Cobertura (JaCoCo)
 
-- 📁 **Informe HTML de cobertura (principal)**  
-  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/index.html  
+- 📁 **[Informe HTML de cobertura (pricipal)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/index.html)**     
   Informe visual generado por JaCoCo donde se puede comprobar la cobertura de líneas, métodos y ramas del código.
 
-- 📄 **Informe XML de JaCoCo**  
-  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/jacoco.xml  
+- 📄 **[Informe XML de JaCoCo](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/jacoco.xml)**    
   Archivo utilizado para análisis automático de la cobertura.
 
-- 📄 **Informe CSV de JaCoCo**  
-  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/jacoco.csv  
+- 📄 **[Informe CSV de JaCoCo](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/jacoco.csv)**    
   Resumen numérico de los resultados de cobertura obtenidos.
 
 ### 🧪 Resultados de las Pruebas Unitarias
 
-- 📁 **Informes de ejecución (Maven Surefire)**  
-  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/tree/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/surefire-reports  
+- 📁 **[Informes de ejecución (Maven Surefire)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/tree/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/surefire-reports)**     
   Contiene los informes generados tras la ejecución de las pruebas unitarias, mostrando los tests ejecutados y su resultado.
 
 ### 📂 Código Analizado y Probado
 
-- 📄 **Clase principal del sistema**  
-  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/src/main/java/RecomendadorActividades.java  
+- 📄 **[Clase principal del sistema](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/src/main/java/RecomendadorActividades.java)**  
   Clase principal sobre la que se han diseñado y aplicado las pruebas unitarias.
 
-- 📄 **Clase de pruebas unitarias (JUnit)**  
-  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/src/test/java/com/grupoBC05/testing/RecomendadorActividadesTest.java  
+- 📄 **[Clase de pruebas unitarias (JUnit)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/src/test/java/com/grupoBC05/testing/RecomendadorActividadesTest.java)**     
   Implementación de las pruebas unitarias que validan el comportamiento de la clase principal.
 
-- 📁 **Directorio completo de tests**  
-  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/tree/develop/ISO2-2025-GrupoBC.05-Testing-P3/src/test/java/com/grupoBC05/testing  
-  Contiene todas las pruebas unitarias desarrolladas para el proyecto.
+- 📁 **[Directorio completo de tests](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/tree/develop/ISO2-2025-GrupoBC.05-Testing-P3/src/test/java/com/grupoBC05/testing)**  
+Contiene todas las pruebas unitarias desarrolladas para el proyecto.
 
 ### ⚙️ Configuración del Testing
 
-- 📄 **Archivo de configuración Maven (pom.xml)**  
-  👉 https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/pom.xml  
+- 📄 **[Archivo de configuración Maven (pom.xml)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/pom.xml)**     
   Incluye la configuración de las herramientas de testing utilizadas:
   - Maven Surefire Plugin
   - JaCoCo Maven Plugin
