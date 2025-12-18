@@ -47,9 +47,7 @@ Contiene todas las pruebas unitarias desarrolladas para el proyecto.
 
 ### 🛠️ Evidencias de Mantenimiento del Proyecto
 
-Las pruebas de mantenimiento del proyecto se apoyan en los informes automáticos generados por Maven Site, ubicados en el directorio:
-
-[Mantenimiento](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/tree/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site)
+Las pruebas de mantenimiento del proyecto se apoyan en los informes automáticos generados por Maven Site, ubicados en el directorio: [Mantenimiento](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/tree/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site)
 
 Desde el archivo [index](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/index.html) se accede de forma centralizada a todas las evidencias que permiten evaluar la mantenibilidad, calidad y estructura del código
 
