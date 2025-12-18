@@ -45,13 +45,40 @@ Contiene todas las pruebas unitarias desarrolladas para el proyecto.
   - Maven Surefire Plugin
   - JaCoCo Maven Plugin
 
+### 🛠️ Evidencias de Mantenimiento del Proyecto
+
+Las pruebas de mantenimiento del proyecto se apoyan en los informes automáticos generados por Maven Site, ubicados en el directorio:
+
+target/site/
+
+Desde el archivo index.html se accede de forma centralizada a todas las evidencias que permiten evaluar la mantenibilidad, calidad y estructura del código
+
+#### 📊 Informes de mantenimiento más relevantes
+##### Cobertura de código (JaCoCo)
+📄 target/site/jacoco/index.html  
+Permite comprobar la cobertura por clases y métodos, identificar código no cubierto y apoyar tareas de refactorización y mantenimiento evolutivo.
+
+##### Resultados de pruebas (Surefire)
+📄 target/site/surefire-report.html  
+Muestra los tests ejecutados y su estado, garantizando la estabilidad del sistema tras cambios.
+
+##### Análisis estático del código
+📄 checkstyle.html · pmd.html · cpd.html · spotbugs.html  
+Detecta problemas de estilo, duplicación, malas prácticas y errores potenciales que afectan a la mantenibilidad.
+
+##### Estructura del proyecto
+📄 project-info.html · dependencies.html · plugins.html  
+Facilita la comprensión del proyecto, sus dependencias y las herramientas configuradas.
+
+##### Documentación y navegación del código
+📁 apidocs/ · testapidocs/ · xref/ · xref-test/  
+Proporciona documentación JavaDoc y navegación entre clases, apoyando el mantenimiento correctivo y evolutivo.
 
 ## 📈 Análisis de Resultados
 
 El informe de JaCoCo muestra un nivel adecuado de cobertura sobre las clases principales del proyecto, permitiendo verificar que los métodos más relevantes han sido correctamente probados.
 
 Las pruebas unitarias se han ejecutado sin errores, lo que indica un comportamiento correcto del sistema según los casos de prueba definidos.
-
 
 
 ## 🧪 Parte Testing
