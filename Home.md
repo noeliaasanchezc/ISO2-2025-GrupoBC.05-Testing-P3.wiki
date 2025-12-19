@@ -53,6 +53,8 @@ Desde el archivo [index](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05
 
 #### 📊 Informes de mantenimiento más relevantes
 - ##### [Cobertura de código (JaCoCo)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/jacoco.xml)
+- ##### [RecomendadorActividadesTest.txt](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/surefire-reports/com.grupoBC05.testing.RecomendadorActividadesTest.txt)
+- ##### [RecomendadorActividadesTest.xml](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/surefire-reports/TEST-com.grupoBC05.testing.RecomendadorActividadesTest.xml)
 Permite comprobar la cobertura por clases y métodos, identificar código no cubierto y apoyar tareas de refactorización y mantenimiento evolutivo.
 
 - ##### [Resultados de pruebas (Surefire)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/surefire-report.html)
