@@ -53,12 +53,10 @@ Contiene todas las pruebas unitarias desarrolladas para el proyecto.
 
 Las pruebas de mantenimiento del proyecto se apoyan en los informes automáticos generados por Maven Site, ubicados en el directorio: [Mantenimiento](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/tree/main/ISO2-2025-GrupoBC.05-Testing-P3/target/site)
 
-Desde el archivo [index](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/main/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/index.html) se accede de forma centralizada a todas las evidencias que permiten evaluar la mantenibilidad, calidad y estructura del código
+Desde el archivo [index](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/main/ISO2-2025-GrupoBC.05-Testing-P3/target/site/index.html) se accede de forma centralizada a todas las evidencias que permiten evaluar la mantenibilidad, calidad y estructura del código
 
 #### 📊 Informes de mantenimiento más relevantes
 - ##### [Cobertura de código (JaCoCo)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/main/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/jacoco.xml)
-- ##### [RecomendadorActividadesTest.txt](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/main/ISO2-2025-GrupoBC.05-Testing-P3/target/surefire-reports/com.grupoBC05.testing.RecomendadorActividadesTest.txt)
-- ##### [RecomendadorActividadesTest.xml](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/main/ISO2-2025-GrupoBC.05-Testing-P3/target/surefire-reports/TEST-com.grupoBC05.testing.RecomendadorActividadesTest.xml)
 Permite comprobar la cobertura por clases y métodos, identificar código no cubierto y apoyar tareas de refactorización y mantenimiento evolutivo.
 
 - ##### [Resultados de pruebas (Surefire)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/main/ISO2-2025-GrupoBC.05-Testing-P3/target/site/surefire-report.html)
