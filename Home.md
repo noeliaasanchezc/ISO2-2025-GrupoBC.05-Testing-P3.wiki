@@ -28,6 +28,8 @@ Todos los documentos y resultados se encuentran en la **rama `develop`** del rep
 
 - 📁 **[Informes de ejecución (Maven Surefire)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/tree/main/ISO2-2025-GrupoBC.05-Testing-P3/target/surefire-reports)**     
   Contiene los informes generados tras la ejecución de las pruebas unitarias, mostrando los tests ejecutados y su resultado.
+<img width="1091" height="103" alt="image" src="https://github.com/user-attachments/assets/4a7b768f-58d6-4650-94fd-d95114079693" />
+
 ![WhatsApp Image 2025-12-19 at 18 22 24](https://github.com/user-attachments/assets/319c6c57-536a-42a7-8a87-551772727680)
 ![WhatsApp Image 2025-12-19 at 18 22 24 (1)](https://github.com/user-attachments/assets/e1006e12-47a6-4fa7-a077-9001846a3727)
 
