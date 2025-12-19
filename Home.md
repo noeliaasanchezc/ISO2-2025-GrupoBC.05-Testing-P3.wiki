@@ -15,6 +15,8 @@ Todos los documentos y resultados se encuentran en la **rama `develop`** del rep
 
 - 📁 **[Informe HTML de cobertura (pricipal)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/index.html)**     
   Informe visual generado por JaCoCo donde se puede comprobar la cobertura de líneas, métodos y ramas del código.
+![WhatsApp Image 2025-12-19 at 18 19 53](https://github.com/user-attachments/assets/c1b2f34a-0cc4-42a7-af6e-2d771a07c1fa)
+
 
 - 📄 **[Informe XML de JaCoCo](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/blob/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/site/jacoco/jacoco.xml)**    
   Archivo utilizado para análisis automático de la cobertura.
@@ -26,6 +28,8 @@ Todos los documentos y resultados se encuentran en la **rama `develop`** del rep
 
 - 📁 **[Informes de ejecución (Maven Surefire)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P3/tree/develop/ISO2-2025-GrupoBC.05-Testing-P3/target/surefire-reports)**     
   Contiene los informes generados tras la ejecución de las pruebas unitarias, mostrando los tests ejecutados y su resultado.
+![WhatsApp Image 2025-12-19 at 18 22 24](https://github.com/user-attachments/assets/319c6c57-536a-42a7-8a87-551772727680)
+![WhatsApp Image 2025-12-19 at 18 22 24 (1)](https://github.com/user-attachments/assets/e1006e12-47a6-4fa7-a077-9001846a3727)
 
 ### 📂 Código Analizado y Probado
 
